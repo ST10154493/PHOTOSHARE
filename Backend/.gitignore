@@ -1,0 +1,8 @@
+#node modules folder
+node_modules/
+#Enviroment variables file
+.env
+.env*
+#certificates
+certs/
+*.pem
